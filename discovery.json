@@ -238,6 +238,42 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-2-decembre-2026",
+    "date": "2026-12-02T11:10:08+00:00",
+    "topic": "surveillance de la mortalité",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "f028c105a257a62553849b5b03fe1a9427a29c17a8e7b1f001fd422251e0d3f2",
+    "digest": "5b1703f1c98170fa50f836d264d87fad35a689a6368220ede05a0e3eeac0fd05",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-2-decembre-2026",
+    "date": "2026-12-02T11:02:14+00:00",
+    "topic": "recours aux urgences",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "02555939dd4476f248f43c7d67aee6132d6164db843804126225f3f6dca511d1",
+    "digest": "ad821f955b843a61643a08d0bc001a4ec6084a10d5779cce81bb4c5a6205778e",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
+    "url": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-32",
+    "date": "2026-12-02T10:33:10+00:00",
+    "topic": "surveillance des arboviroses",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "e58d115b7c5e1f97f46013dc2006d067746a68caa1d5e830a5719b76594a87ea",
+    "digest": "20ab426cf719716cca09feeb49846fd241630de480be2484a4323480bac265ef",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-25-novembre-2026",
     "date": "2026-11-25T16:44:52+00:00",
     "topic": "surveillance de la mortalité",
@@ -258,42 +294,6 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "c402486c336431489401045156fd4895f38c84b470dd6d694289e35577bb55d3",
     "digest": "bf97adedc0ea461ca1cea7104ccab8cb5a65e7b3533a92273e83e479fe60062c",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/index.php/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-25-novembre-2026",
-    "date": "2026-11-25T14:46:38+00:00",
-    "topic": "surveillance respiratoire",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "57041a1e0adae61d855f44ea06c6dc83d6157265f5d671955d043ba666d3ccb3",
-    "digest": "fbfbfc788df09a703b9f4802815dfa330a1ab3c54041aaed17db3cd8029e9e20",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-31",
-    "date": "2026-11-25T09:33:30+00:00",
-    "topic": "surveillance des arboviroses",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "3f87c6e01ae9572556e0c91ba1e245a3b01213f23833c56d673d09dd662b6c6a",
-    "digest": "2fdfb56bc5322cbb19a7ff93eeb5fd6107508157c588102d1612d2fb28379a24",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/infections-a-pneumocoque/bulletin-national/infections-invasives-a-pneumocoques-en-france-bilan-2024",
-    "date": "2026-11-20T08:54:06+00:00",
-    "topic": "surveillance respiratoire",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "a58af5d762f84948f70dacf74509bfe125a72f78fa5b5f3b34a3aba25dd3cf59",
-    "digest": "bad6c11d962d9c1065656299d0039e43f4d18a251c8e636d8d979dd99c1f0b88",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   }
