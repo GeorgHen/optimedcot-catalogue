@@ -232,7 +232,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "d81f1c2b9c0192b89c7112c30fded1c5ee2a4589d5e855c21cc75b9a6218bf9c",
     "digest": "c54c6ef5d808cec43b1d344fe0137cf9579c0ac3d5efba9037b0719a3d628f32",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -256,7 +256,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "b49891630dca4385bd6dc4c1ccc56ab844ed0f0eb62b59bbc55fb9bb6a41271c",
     "digest": "abcc82eb92083a5ee631444e6b1d735547e225313d61f9ba590eab5ecce2e7ec",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
