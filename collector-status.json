@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-04T23:58:45.240730+00:00",
-  "newOrModifiedReferences": 0,
-  "generation": 49,
+  "checkedAt": "2026-12-05T14:32:06.361609+00:00",
+  "newOrModifiedReferences": 2,
+  "generation": 50,
   "sources": [
     {
       "source": "has",
@@ -15,7 +15,7 @@
       "kind": "OFFICIAL",
       "state": "COLLECTED",
       "references": 6,
-      "published": 0
+      "published": 2
     },
     {
       "source": "ameli",

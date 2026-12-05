@@ -224,27 +224,27 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/diabete/infographie/diabete-en-france-chiffres-cles-2023",
+    "url": "https://www.santepubliquefrance.fr/diabete/infographie/diabete-en-france-chiffres-cles-2023",
     "date": "2026-12-03T09:45:00+00:00",
     "topic": "diabète",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "d81f1c2b9c0192b89c7112c30fded1c5ee2a4589d5e855c21cc75b9a6218bf9c",
-    "digest": "c54c6ef5d808cec43b1d344fe0137cf9579c0ac3d5efba9037b0719a3d628f32",
+    "digest": "b6d0cb6b882517bbd26f96d07b30efb3f8fba056470a58c379ab04342737953c",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/infections-a-pneumocoque/bulletin-national/infections-invasives-bacteriennes-en-2025-bilan-des-donnees-de-surveillance-du-reseau-epibac",
+    "url": "https://www.santepubliquefrance.fr/infections-a-pneumocoque/bulletin-national/infections-invasives-bacteriennes-en-2025-bilan-des-donnees-de-surveillance-du-reseau-epibac",
     "date": "2026-12-03T09:43:30+00:00",
     "topic": "prévention des infections",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "a7befa8b6b07426d2aacf11c48784ad04db61cf041a2af8685057e2dcf31e743",
-    "digest": "35874961a35bac37ac1a610f815664afed6485fd32728143b7e366a3984cce7c",
-    "verification": "UNCHANGED_REFERENCE",
+    "digest": "de4ab8a30d1dd918a74c92bc1dc234fafb040a7f603d498d2209de9e49fd7fac",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -284,15 +284,15 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-32",
+    "url": "https://www.santepubliquefrance.fr/index.php/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-32",
     "date": "2026-12-02T10:33:10+00:00",
     "topic": "surveillance des arboviroses",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "316efbc53265d3749ee45d10286ae1a9d657ff6a4c154d342330e3e0826fd033",
-    "digest": "8b4aa8f31f3ffda2e163666be5e8cf23dfc10ea184713ec146468aced69e5f02",
-    "verification": "UNCHANGED_REFERENCE",
+    "digest": "3a2f8eb2a15b17a77c1469c92306e1f22519d695d2cb7ef230ed589e8e320af3",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   }
 ]
