@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-07T17:17:13.083038+00:00",
-  "newOrModifiedReferences": 1,
+  "checkedAt": "2026-12-08T05:43:29.421027+00:00",
+  "newOrModifiedReferences": 0,
   "generation": 51,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
-      "references": 0,
+      "references": 16,
       "published": 0
     },
     {
@@ -15,7 +15,7 @@
       "kind": "OFFICIAL",
       "state": "COLLECTED",
       "references": 6,
-      "published": 1
+      "published": 0
     },
     {
       "source": "ameli",
@@ -34,7 +34,7 @@
       "source": "ministere",
       "kind": "OFFICIAL",
       "state": "UNAVAILABLE_OR_QUARANTINED",
-      "reason": "HTML non qualifié pour publication automatique ; source enregistrée, aucune synthèse générée"
+      "reason": "Accès impossible curl: (56) Recv failure: Connection was reset\r\n"
     },
     {
       "source": "omniprat",
