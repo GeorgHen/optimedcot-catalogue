@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev",
+    "date": "2025-10-02T12:14:03+00:00",
+    "topic": "vaccination",
+    "issuer": "has",
+    "type": "OFFICIAL",
+    "profile": "has-rss-metadata-v1",
+    "descriptionDigest": "d9f8937c05e4d2251ed96e15fb454e8b4d2d34beb9a6d820d6b09bfef5f9df27",
+    "officialTitle": "Élaboration d’une stratégie vaccinale contre l’encéphalite à tiques (TBE) chez les sujets à risque d’exposition au virus de l’encéphalite à tiques (TBEV)",
+    "officialAbstract": "Face à l’augmentation du nombre de cas autochtones d’encéphalite à tiques et à l’extension des zones de circulation du virus en France, la Haute Autorité de santé définit une stratégie vaccinale ciblée qui distingue les expositions professionnelles et non professionnelles. La vaccination est recommandée aux professionnels exposés à un risque élevé de piqûres de tiques dans les régions de circulation active du virus et peut être proposée, dès l’âge de 3 ans, après évaluation individuelle du risque, aux personnes exposées dans leur lieu de résidence, lors de séjours ou d’activités de loisirs. Elle complète les mesures de protection contre les piqûres de tiques et de prévention de l’exposition alimentaire.",
+    "digest": "dc42a4ac7d8d9d23cc260dc4b41438e44067c4f230f2a2c8123c2fa67c89aa18",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.has-sante.fr/jcms/p_4627136/fr/strategie-de-vaccination-contre-la-covid-19",
     "date": "2026-12-03T15:14:13+00:00",
     "topic": "vaccination",
@@ -238,6 +252,18 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
+    "url": "https://www.santepubliquefrance.fr/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
+    "date": "2026-12-10T16:55:48+00:00",
+    "topic": "prévention des infections",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "b99130f81a7120a1d11e5551108bba70e32c503c40617d3e283f149d8fca759b",
+    "digest": "3114bafac5c724ff243f8755a626eacc259d6009064e0ecc53351cb2f88be05e",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.santepubliquefrance.fr/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-3-novembre-2026",
     "date": "2026-12-09T16:20:02+00:00",
     "topic": "santé mentale",
@@ -246,7 +272,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "4658b98599ceba0978b9ab290fab4d061d983a84f94a32c51f524a0f59fff049",
     "digest": "95e04058186188919bcd079931457c461416a00223f8c561adbd351adcfc142c",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -258,7 +284,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "4d61bcbf5365efbac3da261147781770f5336dd4a46bd5ddf2f5f33507728435",
     "digest": "4a5973fd0045dea54c31cbf56d640d58e8593c6dd89fe5eeac5eff96c22b7eaf",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -270,7 +296,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "43c0494eda82d1e53b45755a5417bb0e1ea9b6a5d86c900835ff4d3117179a66",
     "digest": "a6bec8616073efb436c79706572a0d30b1ae35ced4dbf020e4d4fcd928fa615d",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -282,7 +308,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "08620ed4a854bd807bb8731224c1dff55620232a5957aa12d3f70d64c767b7af",
     "digest": "47bb961e1a10ce5ec0fe7b41d18268708de817ccbb660a1703f1837ecaf9d01d",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -294,18 +320,6 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "bce32b326fbbe3352ea77ef5497e31f4ffb95f74f5b7835155d5470521574a28",
     "digest": "3f092e4946fecad6c69e9b22483574edf5a168fc43c5be8a1d51b81edf2bb683",
-    "verification": "VERIFIED_REFERENCE_ONLY",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/diabete/infographie/diabete-en-france-chiffres-cles-2023",
-    "date": "2026-12-03T09:45:00+00:00",
-    "topic": "diabète",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "d81f1c2b9c0192b89c7112c30fded1c5ee2a4589d5e855c21cc75b9a6218bf9c",
-    "digest": "b6d0cb6b882517bbd26f96d07b30efb3f8fba056470a58c379ab04342737953c",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   }
