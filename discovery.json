@@ -10,7 +10,7 @@
     "officialTitle": "Élaboration d’une stratégie vaccinale contre l’encéphalite à tiques (TBE) chez les sujets à risque d’exposition au virus de l’encéphalite à tiques (TBEV)",
     "officialAbstract": "Face à l’augmentation du nombre de cas autochtones d’encéphalite à tiques et à l’extension des zones de circulation du virus en France, la Haute Autorité de santé définit une stratégie vaccinale ciblée qui distingue les expositions professionnelles et non professionnelles. La vaccination est recommandée aux professionnels exposés à un risque élevé de piqûres de tiques dans les régions de circulation active du virus et peut être proposée, dès l’âge de 3 ans, après évaluation individuelle du risque, aux personnes exposées dans leur lieu de résidence, lors de séjours ou d’activités de loisirs. Elle complète les mesures de protection contre les piqûres de tiques et de prévention de l’exposition alimentaire.",
     "digest": "dc42a4ac7d8d9d23cc260dc4b41438e44067c4f230f2a2c8123c2fa67c89aa18",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -252,14 +252,14 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
     "date": "2026-12-10T16:55:48+00:00",
     "topic": "prévention des infections",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "b99130f81a7120a1d11e5551108bba70e32c503c40617d3e283f149d8fca759b",
-    "digest": "3114bafac5c724ff243f8755a626eacc259d6009064e0ecc53351cb2f88be05e",
+    "digest": "ddffdb7cf3e7bc9ef9b04a94ad36628e5b80b77b2a7d1b94b3fb05e85f476c56",
     "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   },
@@ -288,39 +288,39 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-9-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-9-decembre-2026",
     "date": "2026-12-09T14:56:17+00:00",
     "topic": "recours aux urgences",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "43c0494eda82d1e53b45755a5417bb0e1ea9b6a5d86c900835ff4d3117179a66",
-    "digest": "a6bec8616073efb436c79706572a0d30b1ae35ced4dbf020e4d4fcd928fa615d",
-    "verification": "UNCHANGED_REFERENCE",
+    "digest": "d830e367e843fc32cebce49b864e6a916a7298e2f03a1cc060b4aedf28bcd8e4",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-9-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-9-decembre-2026",
     "date": "2026-12-09T14:45:17+00:00",
     "topic": "surveillance de la mortalité",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "08620ed4a854bd807bb8731224c1dff55620232a5957aa12d3f70d64c767b7af",
-    "digest": "47bb961e1a10ce5ec0fe7b41d18268708de817ccbb660a1703f1837ecaf9d01d",
-    "verification": "UNCHANGED_REFERENCE",
+    "digest": "d66d9c4cab14628e8e87cc090270ae0ccb0ecd54ec4853d8a2fb5cbb3a0ba91f",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-9-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-9-decembre-2026",
     "date": "2026-12-09T14:23:43+00:00",
     "topic": "surveillance respiratoire",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
-    "descriptionDigest": "bce32b326fbbe3352ea77ef5497e31f4ffb95f74f5b7835155d5470521574a28",
-    "digest": "3f092e4946fecad6c69e9b22483574edf5a168fc43c5be8a1d51b81edf2bb683",
-    "verification": "UNCHANGED_REFERENCE",
+    "descriptionDigest": "6a450cadcf8f3f399dea4afee19545a02636488ea418ce4d91e7c6f07b2a0573",
+    "digest": "e968a459c16741ec0a7dd77e43675ae1098f2f26471a41240d4d118a22fd06fc",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   }
 ]
