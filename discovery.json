@@ -260,19 +260,19 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "b99130f81a7120a1d11e5551108bba70e32c503c40617d3e283f149d8fca759b",
     "digest": "ddffdb7cf3e7bc9ef9b04a94ad36628e5b80b77b2a7d1b94b3fb05e85f476c56",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-3-novembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-3-novembre-2026",
     "date": "2026-12-09T16:20:02+00:00",
     "topic": "santé mentale",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "4658b98599ceba0978b9ab290fab4d061d983a84f94a32c51f524a0f59fff049",
-    "digest": "95e04058186188919bcd079931457c461416a00223f8c561adbd351adcfc142c",
-    "verification": "UNCHANGED_REFERENCE",
+    "digest": "b890ce69cf872f83358fda865f529356a58d621b78074e9a14ed68115d652ee7",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -296,7 +296,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "43c0494eda82d1e53b45755a5417bb0e1ea9b6a5d86c900835ff4d3117179a66",
     "digest": "d830e367e843fc32cebce49b864e6a916a7298e2f03a1cc060b4aedf28bcd8e4",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -308,18 +308,18 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "08620ed4a854bd807bb8731224c1dff55620232a5957aa12d3f70d64c767b7af",
     "digest": "d66d9c4cab14628e8e87cc090270ae0ccb0ecd54ec4853d8a2fb5cbb3a0ba91f",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-9-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-9-decembre-2026",
     "date": "2026-12-09T14:23:43+00:00",
     "topic": "surveillance respiratoire",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "6a450cadcf8f3f399dea4afee19545a02636488ea418ce4d91e7c6f07b2a0573",
-    "digest": "e968a459c16741ec0a7dd77e43675ae1098f2f26471a41240d4d118a22fd06fc",
+    "digest": "85fd951051da9e9c58b2b6554476afa477b9590943ca99e4973adf5539c363e8",
     "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   }
