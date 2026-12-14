@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-13T20:05:52.814569+00:00",
-  "newOrModifiedReferences": 0,
-  "generation": 56,
+  "checkedAt": "2026-12-14T22:58:45.877565+00:00",
+  "newOrModifiedReferences": 2,
+  "generation": 57,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
-      "references": 18,
-      "published": 0
+      "references": 19,
+      "published": 1
     },
     {
       "source": "spf",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
       "references": 6,
-      "published": 0
+      "published": 1
     },
     {
       "source": "ameli",
@@ -27,7 +27,7 @@
       "source": "ansm",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
-      "references": 0,
+      "references": 1,
       "published": 0
     },
     {

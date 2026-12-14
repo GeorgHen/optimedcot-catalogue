@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere",
+    "date": "2026-12-03T15:20:42+00:00",
+    "topic": "surveillance respiratoire",
+    "issuer": "has",
+    "type": "OFFICIAL",
+    "profile": "has-rss-metadata-v1",
+    "descriptionDigest": "afdfb1a07303a844518f88ba12aa7fcbafc427657cec103ccd268072ccb1989e",
+    "officialTitle": "Stratégies de vaccination contre la COVID-19 et la grippe saisonnière",
+    "officialAbstract": "La COVID-19 et la grippe saisonnière peuvent être graves chez les personnes âgées. mCOMBRIAX est un vaccin combiné indiqué pour l’immunisation active contre la grippe saisonnière et la COVID-19 chez les personnes âgées de 50 ans et plus. Le laboratoire Moderna revendique l’utilisation préférentielle pour la vaccination contre la grippe saisonnière chez les personnes âgées de 65 ans et plus, au même titre qu’EFLUELDA et FLUAD. La HAS ne recommande pas à ce stade son intégration à la stratégie antigrippale, en l’absence notamment de données d’efficacité clinique propres à ce vaccin et une réactogénicité plus fréquente.",
+    "digest": "f108df6d1023b3499e042b79b4648f6e4956364546660822bc2c630784f18468",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev",
     "date": "2025-10-02T12:14:03+00:00",
     "topic": "vaccination",
@@ -252,6 +266,18 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
+    "url": "https://www.santepubliquefrance.fr/presse/grippe-saisonniere-entree-en-phase-epidemique-et-lancement-des-modelisations-2026-2027",
+    "date": "2026-12-14T16:51:40+00:00",
+    "topic": "surveillance respiratoire",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "abf7ee2d06ee729fe0f61da41b22c449f5cf5affb438659d7d19f8a05559a8c0",
+    "digest": "7b680d17ac42030c31df8f3467f3fb83241d053ef1e9cec3ba632c6dd1c79336",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.santepubliquefrance.fr/index.php/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
     "date": "2026-12-10T16:55:48+00:00",
     "topic": "prévention des infections",
@@ -288,39 +314,39 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-9-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-9-decembre-2026",
     "date": "2026-12-09T14:56:17+00:00",
     "topic": "recours aux urgences",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "43c0494eda82d1e53b45755a5417bb0e1ea9b6a5d86c900835ff4d3117179a66",
-    "digest": "d830e367e843fc32cebce49b864e6a916a7298e2f03a1cc060b4aedf28bcd8e4",
+    "digest": "a6bec8616073efb436c79706572a0d30b1ae35ced4dbf020e4d4fcd928fa615d",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-9-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-9-decembre-2026",
     "date": "2026-12-09T14:45:17+00:00",
     "topic": "surveillance de la mortalité",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "08620ed4a854bd807bb8731224c1dff55620232a5957aa12d3f70d64c767b7af",
-    "digest": "d66d9c4cab14628e8e87cc090270ae0ccb0ecd54ec4853d8a2fb5cbb3a0ba91f",
+    "digest": "47bb961e1a10ce5ec0fe7b41d18268708de817ccbb660a1703f1837ecaf9d01d",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-9-decembre-2026",
-    "date": "2026-12-09T14:23:43+00:00",
+    "url": "https://ansm.sante.fr/actualites/infections-respiratoires-en-hausse-la-couverture-des-besoins-en-produits-de-sante-hivernaux-reste-assuree",
+    "date": "2026-12-14T15:00:06+00:00",
     "topic": "surveillance respiratoire",
-    "issuer": "spf",
+    "issuer": "ansm",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
-    "descriptionDigest": "6a450cadcf8f3f399dea4afee19545a02636488ea418ce4d91e7c6f07b2a0573",
-    "digest": "85fd951051da9e9c58b2b6554476afa477b9590943ca99e4973adf5539c363e8",
-    "verification": "UNCHANGED_REFERENCE",
+    "descriptionDigest": "2a3ed7e3261fe4fd9e08830f48e35899b66d69d9ab45c54cb635242acdedb623",
+    "digest": "c1eec489789431a6692bdd0548a00c225eb794f56634f9fc07aadca9d870151c",
+    "verification": "PENDING_QUALIFICATION",
     "clinicalVerification": "NOT_ASSESSED"
   }
 ]
