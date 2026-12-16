@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-14T22:58:45.877565+00:00",
-  "newOrModifiedReferences": 2,
-  "generation": 57,
+  "checkedAt": "2026-12-16T01:23:39.160686+00:00",
+  "newOrModifiedReferences": 1,
+  "generation": 58,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
-      "references": 19,
-      "published": 1
+      "references": 18,
+      "published": 0
     },
     {
       "source": "spf",
@@ -27,7 +27,7 @@
       "source": "ansm",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
-      "references": 1,
+      "references": 0,
       "published": 0
     },
     {
