@@ -252,6 +252,42 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
+    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-16-decembre-2026",
+    "date": "2026-12-16T15:46:12+00:00",
+    "topic": "surveillance respiratoire",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "1e8e0ee4a7ebee92acba342816d626ff5214b25812476e6cd6c23305308772c3",
+    "digest": "6fe484ce0d6539e8723e9e0154f44288aa2443c0a2091938855af7274e030a50",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
+    "date": "2026-12-16T14:52:43+00:00",
+    "topic": "surveillance de la mortalité",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "b7d4445b678b8f3426d229f64234ad7bf3b277461c2849f80b928de7ce5dfc2a",
+    "digest": "68108c33e8a076c9fb898cce1f9fbefdfc14c987e006a20fa98023b2a8542ab3",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-16-decembre-2026",
+    "date": "2026-12-16T14:30:40+00:00",
+    "topic": "recours aux urgences",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "2ec2fd32118909745c5885743b232ca273a7ab8cd708690ad727a3914fc74a18",
+    "digest": "086351e295b21730d9f9cd1a2b023ac246c13d5bd9599b8c6c7574008a436be8",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.santepubliquefrance.fr/presse/grippe-saisonniere-entree-en-phase-epidemique-et-lancement-des-modelisations-2026-2027",
     "date": "2026-12-14T16:51:40+00:00",
     "topic": "surveillance respiratoire",
@@ -272,54 +308,6 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "b99130f81a7120a1d11e5551108bba70e32c503c40617d3e283f149d8fca759b",
     "digest": "3114bafac5c724ff243f8755a626eacc259d6009064e0ecc53351cb2f88be05e",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-3-novembre-2026",
-    "date": "2026-12-09T16:20:02+00:00",
-    "topic": "santé mentale",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "4658b98599ceba0978b9ab290fab4d061d983a84f94a32c51f524a0f59fff049",
-    "digest": "95e04058186188919bcd079931457c461416a00223f8c561adbd351adcfc142c",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-9-decembre-2026",
-    "date": "2026-12-09T15:52:53+00:00",
-    "topic": "santé mentale",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "4d61bcbf5365efbac3da261147781770f5336dd4a46bd5ddf2f5f33507728435",
-    "digest": "7c13bb059cba8bae3143a478eb7abbdd202e5c765635503113af32c2e598c106",
-    "verification": "VERIFIED_REFERENCE_ONLY",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-9-decembre-2026",
-    "date": "2026-12-09T14:56:17+00:00",
-    "topic": "recours aux urgences",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "43c0494eda82d1e53b45755a5417bb0e1ea9b6a5d86c900835ff4d3117179a66",
-    "digest": "a6bec8616073efb436c79706572a0d30b1ae35ced4dbf020e4d4fcd928fa615d",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-9-decembre-2026",
-    "date": "2026-12-09T14:45:17+00:00",
-    "topic": "surveillance de la mortalité",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "08620ed4a854bd807bb8731224c1dff55620232a5957aa12d3f70d64c767b7af",
-    "digest": "47bb961e1a10ce5ec0fe7b41d18268708de817ccbb660a1703f1837ecaf9d01d",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   }
