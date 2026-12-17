@@ -238,20 +238,6 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.has-sante.fr/jcms/p_3701698/fr/grippe-saisonniere-evaluation-de-la-pertinence-d-une-obligation-vaccinale",
-    "date": "2025-10-22T13:30:39+00:00",
-    "topic": "surveillance respiratoire",
-    "issuer": "has",
-    "type": "OFFICIAL",
-    "profile": "has-rss-metadata-v1",
-    "descriptionDigest": "d205b926eb78d80d8260612300b55435d4f0ffb051d10c9e01b52aebb5778476",
-    "officialTitle": "Grippe saisonnière : Évaluation de la pertinence d'une obligation vaccinale",
-    "officialAbstract": "Dans le cadre d’une saisine ministérielle, la HAS a évalué la pertinence d’une obligation vaccinale annuelle contre la grippe saisonnière. Elle recommande le maintien de la recommandation vaccinale antigrippale en vigueur pour les personnes âgées en collectivité, sans obligation vaccinale. Pour les professionnels des secteurs sanitaire et médico-social, la HAS recommande d’instaurer progressivement une obligation vaccinale en priorisant les EHPAD et USLD.",
-    "digest": "71d9b9b3772d9b79a32a976209d1eef5c169313c160afde7a25b8e4d7a511beb",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
     "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T15:46:12+00:00",
     "topic": "surveillance respiratoire",
@@ -264,15 +250,15 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T14:52:43+00:00",
     "topic": "surveillance de la mortalité",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "b7d4445b678b8f3426d229f64234ad7bf3b277461c2849f80b928de7ce5dfc2a",
-    "digest": "68108c33e8a076c9fb898cce1f9fbefdfc14c987e006a20fa98023b2a8542ab3",
-    "verification": "UNCHANGED_REFERENCE",
+    "digest": "e1028693e6a4d0110e6f5b430846e55a3cfc1d5ec34b7424c627a14795f187f6",
+    "verification": "VERIFIED_REFERENCE_ONLY",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
@@ -300,14 +286,14 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
     "date": "2026-12-10T16:55:48+00:00",
     "topic": "prévention des infections",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "b99130f81a7120a1d11e5551108bba70e32c503c40617d3e283f149d8fca759b",
-    "digest": "3114bafac5c724ff243f8755a626eacc259d6009064e0ecc53351cb2f88be05e",
+    "digest": "ddffdb7cf3e7bc9ef9b04a94ad36628e5b80b77b2a7d1b94b3fb05e85f476c56",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   }
