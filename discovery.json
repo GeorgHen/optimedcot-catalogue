@@ -250,15 +250,15 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T14:52:43+00:00",
     "topic": "surveillance de la mortalité",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "b7d4445b678b8f3426d229f64234ad7bf3b277461c2849f80b928de7ce5dfc2a",
-    "digest": "e1028693e6a4d0110e6f5b430846e55a3cfc1d5ec34b7424c627a14795f187f6",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "digest": "68108c33e8a076c9fb898cce1f9fbefdfc14c987e006a20fa98023b2a8542ab3",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
