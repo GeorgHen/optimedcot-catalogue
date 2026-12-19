@@ -198,7 +198,7 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "abf7ee2d06ee729fe0f61da41b22c449f5cf5affb438659d7d19f8a05559a8c0",
     "digest": "e59074b41215f2f43523121abdfed51c633a29668b018e84af9638e954a2e716",
-    "verification": "VERIFIED_REFERENCE_ONLY",
+    "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
