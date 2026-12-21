@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-21T13:17:41.951593+00:00",
-  "newOrModifiedReferences": 0,
-  "generation": 62,
+  "checkedAt": "2026-12-21T23:40:48.745341+00:00",
+  "newOrModifiedReferences": 1,
+  "generation": 63,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
       "references": 11,
-      "published": 0
+      "published": 1
     },
     {
       "source": "spf",
@@ -34,7 +34,7 @@
       "source": "ministere",
       "kind": "OFFICIAL",
       "state": "UNAVAILABLE_OR_QUARANTINED",
-      "reason": "Accès impossible curl: (56) Recv failure: Connection was reset\r\n"
+      "reason": "HTML non qualifié pour publication automatique ; source enregistrée, aucune synthèse générée"
     },
     {
       "source": "omniprat",

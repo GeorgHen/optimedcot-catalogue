@@ -1,5 +1,19 @@
 [
   {
+    "url": "https://www.has-sante.fr/jcms/p_4641713/fr/sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie-rapport-d-evaluation",
+    "date": "2026-12-21T10:00:44+00:00",
+    "topic": "santé mentale",
+    "issuer": "has",
+    "type": "OFFICIAL",
+    "profile": "has-rss-metadata-v1",
+    "descriptionDigest": "26ac66a11d4717fa002b207698b050aa0a27aacb9f38f337760278a5876b3174",
+    "officialTitle": "Séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie - rapport d'évaluation",
+    "officialAbstract": "Evaluer l’intérêt clinique de l’utilisation du SHD ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie",
+    "digest": "a3d654a8eb40bbf82fbd9686ec17d15d2e3be95d9423ec7c205bdf208149b164",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere",
     "date": "2026-12-03T15:20:42+00:00",
     "topic": "surveillance respiratoire",
@@ -140,20 +154,6 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.has-sante.fr/jcms/p_3525810/fr/prescription-des-antibiotiques-en-pratique-bucco-dentaire",
-    "date": "2024-06-24T07:17:04+00:00",
-    "topic": "prévention des infections",
-    "issuer": "has",
-    "type": "OFFICIAL",
-    "profile": "has-rss-metadata-v1",
-    "descriptionDigest": "ac2f6e9bcf08fc11b6a70c039545e88d6e580d61ea8a909d0b355492f2d27f04",
-    "officialTitle": "Prescription des antibiotiques en pratique bucco-dentaire",
-    "officialAbstract": "Ce document présente les recommandations actualisées pour la prescription rationnelle des antibiotiques en pratique bucco-dentaire, visant à limiter l’antibiorésistance en précisant les indications, posologies et modalités d’antibioprophylaxie pour les patients généraux et à risque, tout en insistant sur l’importance d’un geste local associé et la nécessité d’une réévaluation rapide du traitement, avec l’amoxicilline comme antibiotique de première intention et la restriction de l’usage systématique d’antibiotiques ou d’antibiothérapie locale",
-    "digest": "7c318558b7c8358c5e011340abee52a30f87c510bfeb3bd3b65254ed8eff747a",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
     "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T15:46:12+00:00",
     "topic": "surveillance respiratoire",
@@ -166,14 +166,14 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T14:52:43+00:00",
     "topic": "surveillance de la mortalité",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "b7d4445b678b8f3426d229f64234ad7bf3b277461c2849f80b928de7ce5dfc2a",
-    "digest": "68108c33e8a076c9fb898cce1f9fbefdfc14c987e006a20fa98023b2a8542ab3",
+    "digest": "e1028693e6a4d0110e6f5b430846e55a3cfc1d5ec34b7424c627a14795f187f6",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
