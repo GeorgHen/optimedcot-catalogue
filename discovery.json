@@ -178,14 +178,14 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-16-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-16-decembre-2026",
     "date": "2026-12-16T14:30:40+00:00",
     "topic": "recours aux urgences",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "2ec2fd32118909745c5885743b232ca273a7ab8cd708690ad727a3914fc74a18",
-    "digest": "086351e295b21730d9f9cd1a2b023ac246c13d5bd9599b8c6c7574008a436be8",
+    "digest": "d21dbd6dbee4b0615573b5c0b6e1cbe253cdfe78619044659197417824ac336a",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },

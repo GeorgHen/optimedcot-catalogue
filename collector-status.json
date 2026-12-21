@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T20:36:56.715340+00:00",
+  "checkedAt": "2026-12-21T13:17:41.951593+00:00",
   "newOrModifiedReferences": 0,
   "generation": 62,
   "sources": [
@@ -34,7 +34,7 @@
       "source": "ministere",
       "kind": "OFFICIAL",
       "state": "UNAVAILABLE_OR_QUARANTINED",
-      "reason": "HTML non qualifié pour publication automatique ; source enregistrée, aucune synthèse générée"
+      "reason": "Accès impossible curl: (56) Recv failure: Connection was reset\r\n"
     },
     {
       "source": "omniprat",
