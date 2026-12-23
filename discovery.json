@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-23-decembre-2026",
+    "date": "2026-12-23T14:23:00+00:00",
+    "topic": "surveillance de la mortalité",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "237f19046a87aec270f4729ca5379c45c5cf80e6295dd607a03be0c4fe046596",
+    "digest": "a2bab341d732fddfd5a307ae560e8872c271f4b275198966e8611b9b5ee6ab66",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
+    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/bulletin-du-reseau-oscour-du-23-decembre-2026",
+    "date": "2026-12-23T14:12:00+00:00",
+    "topic": "recours aux urgences",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "a292f2e9659a85925ca2c7c476bf4785d97c6e73c86bef80c0a24a9363716b4f",
+    "digest": "f888e79a5bfeb618661eeaf09b4bac34706b8e7fb5704cceeea175636020c51d",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
+    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-23-decembre-2026",
+    "date": "2026-12-23T13:54:47+00:00",
+    "topic": "surveillance respiratoire",
+    "issuer": "spf",
+    "type": "OFFICIAL",
+    "profile": "reference-only-v2",
+    "descriptionDigest": "44952fc34d53f2ab7728b898bf0c230824bc5eee2dafbd5aa89d96e4b34c1e9e",
+    "digest": "8b8aba0ef081376d0a0a9fefde74c240e4349560cd6dd8ffb9e57fc7b55b130b",
+    "verification": "VERIFIED_REFERENCE_ONLY",
+    "clinicalVerification": "NOT_ASSESSED"
+  },
+  {
     "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T15:46:12+00:00",
     "topic": "surveillance respiratoire",
@@ -32,30 +68,6 @@
     "profile": "reference-only-v2",
     "descriptionDigest": "2ec2fd32118909745c5885743b232ca273a7ab8cd708690ad727a3914fc74a18",
     "digest": "086351e295b21730d9f9cd1a2b023ac246c13d5bd9599b8c6c7574008a436be8",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/index.php/presse/grippe-saisonniere-entree-en-phase-epidemique-et-lancement-des-modelisations-2026-2027",
-    "date": "2026-12-14T16:51:40+00:00",
-    "topic": "surveillance respiratoire",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "abf7ee2d06ee729fe0f61da41b22c449f5cf5affb438659d7d19f8a05559a8c0",
-    "digest": "e59074b41215f2f43523121abdfed51c633a29668b018e84af9638e954a2e716",
-    "verification": "UNCHANGED_REFERENCE",
-    "clinicalVerification": "NOT_ASSESSED"
-  },
-  {
-    "url": "https://www.santepubliquefrance.fr/rougeole/bulletin-national/rougeole-en-france-du-1er-janvier-au-30-novembre-2026",
-    "date": "2026-12-10T16:55:48+00:00",
-    "topic": "prévention des infections",
-    "issuer": "spf",
-    "type": "OFFICIAL",
-    "profile": "reference-only-v2",
-    "descriptionDigest": "b99130f81a7120a1d11e5551108bba70e32c503c40617d3e283f149d8fca759b",
-    "digest": "3114bafac5c724ff243f8755a626eacc259d6009064e0ecc53351cb2f88be05e",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   }

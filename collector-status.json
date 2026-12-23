@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-23T12:29:59.308806+00:00",
-  "newOrModifiedReferences": 0,
-  "generation": 63,
+  "checkedAt": "2026-12-23T21:59:55.586892+00:00",
+  "newOrModifiedReferences": 3,
+  "generation": 64,
   "sources": [
     {
       "source": "has",
@@ -13,8 +13,8 @@
       "source": "spf",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
-      "references": 5,
-      "published": 0
+      "references": 6,
+      "published": 3
     },
     {
       "source": "ameli",
@@ -33,7 +33,7 @@
       "source": "ministere",
       "kind": "OFFICIAL",
       "state": "UNAVAILABLE_OR_QUARANTINED",
-      "reason": "HTML non qualifié pour publication automatique ; source enregistrée, aucune synthèse générée"
+      "reason": "Accès impossible curl: (28) Connection timed out after 8001 milliseconds\r\n"
     },
     {
       "source": "omniprat",
