@@ -1,13 +1,13 @@
 [
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-23-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-23-decembre-2026",
     "date": "2026-12-23T14:23:00+00:00",
     "topic": "surveillance de la mortalité",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "237f19046a87aec270f4729ca5379c45c5cf80e6295dd607a03be0c4fe046596",
-    "digest": "a2bab341d732fddfd5a307ae560e8872c271f4b275198966e8611b9b5ee6ab66",
+    "digest": "6e674d1edd5c5e5d49ad6476031dc1ad8eeac97ddc8b3b0105b7191ae64bbf2f",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
@@ -36,14 +36,14 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/index.php/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-16-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-16-decembre-2026",
     "date": "2026-12-16T15:46:12+00:00",
     "topic": "surveillance respiratoire",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "1e8e0ee4a7ebee92acba342816d626ff5214b25812476e6cd6c23305308772c3",
-    "digest": "ad2c2f969feb190523b339eabe42ae17bfe425109462a732c2ca96e18ecec29c",
+    "digest": "6fe484ce0d6539e8723e9e0154f44288aa2443c0a2091938855af7274e030a50",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   },
