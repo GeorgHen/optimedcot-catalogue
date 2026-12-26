@@ -1,21 +1,20 @@
 {
-  "checkedAt": "2026-12-25T21:59:43.902001+00:00",
-  "newOrModifiedReferences": 1,
+  "checkedAt": "2026-12-26T11:48:00.250709+00:00",
+  "newOrModifiedReferences": 0,
   "generation": 66,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
-      "state": "COLLECTED",
-      "references": 11,
-      "published": 0
+      "state": "UNAVAILABLE_OR_QUARANTINED",
+      "reason": "Accès impossible curl: (22) The requested URL returned error: 403\r\n"
     },
     {
       "source": "spf",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
       "references": 6,
-      "published": 1
+      "published": 0
     },
     {
       "source": "ameli",
@@ -34,7 +33,7 @@
       "source": "ministere",
       "kind": "OFFICIAL",
       "state": "UNAVAILABLE_OR_QUARANTINED",
-      "reason": "HTML non qualifié pour publication automatique ; source enregistrée, aucune synthèse générée"
+      "reason": "Accès impossible curl: (56) Recv failure: Connection was reset\r\n"
     },
     {
       "source": "omniprat",
