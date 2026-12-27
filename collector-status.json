@@ -1,13 +1,14 @@
 {
-  "checkedAt": "2026-12-26T20:59:08.202201+00:00",
+  "checkedAt": "2026-12-27T11:55:06.353692+00:00",
   "newOrModifiedReferences": 0,
   "generation": 66,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
-      "state": "UNAVAILABLE_OR_QUARANTINED",
-      "reason": "Accès impossible curl: (22) The requested URL returned error: 403\r\n"
+      "state": "COLLECTED",
+      "references": 11,
+      "published": 0
     },
     {
       "source": "spf",
