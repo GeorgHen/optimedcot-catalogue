@@ -1,21 +1,20 @@
 {
-  "checkedAt": "2026-12-29T22:45:10.993501+00:00",
-  "newOrModifiedReferences": 0,
-  "generation": 66,
+  "checkedAt": "2026-12-30T12:58:09.466155+00:00",
+  "newOrModifiedReferences": 2,
+  "generation": 67,
   "sources": [
     {
       "source": "has",
       "kind": "OFFICIAL",
-      "state": "COLLECTED",
-      "references": 11,
-      "published": 0
+      "state": "UNAVAILABLE_OR_QUARANTINED",
+      "reason": "Accès impossible curl: (22) The requested URL returned error: 403\r\n"
     },
     {
       "source": "spf",
       "kind": "OFFICIAL",
       "state": "COLLECTED",
       "references": 6,
-      "published": 0
+      "published": 2
     },
     {
       "source": "ameli",
