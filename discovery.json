@@ -60,14 +60,14 @@
     "clinicalVerification": "NOT_ASSESSED"
   },
   {
-    "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-23-decembre-2026",
+    "url": "https://www.santepubliquefrance.fr/index.php/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-23-decembre-2026",
     "date": "2026-12-23T13:54:47+00:00",
     "topic": "surveillance respiratoire",
     "issuer": "spf",
     "type": "OFFICIAL",
     "profile": "reference-only-v2",
     "descriptionDigest": "44952fc34d53f2ab7728b898bf0c230824bc5eee2dafbd5aa89d96e4b34c1e9e",
-    "digest": "8b8aba0ef081376d0a0a9fefde74c240e4349560cd6dd8ffb9e57fc7b55b130b",
+    "digest": "8e8900f02867bb94fd99aba8e5bf174f32ac71da7d296010682b3ed1ea6d5d75",
     "verification": "UNCHANGED_REFERENCE",
     "clinicalVerification": "NOT_ASSESSED"
   }
